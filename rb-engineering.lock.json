@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project": "rennanbrasileiro/Portal_RB_Hub",
+  "library": {
+    "repository": "rennanbrasileiro/rb-hub-ai-source-library",
+    "commit": "c59d5430015678920e2bc3ad5c45f091d0751c4d"
+  },
+  "architecture": "React e Vite",
+  "assets": [
+    {
+      "id": "zod",
+      "purpose": "Preservar os esquemas e a validação de dados da aplicação.",
+      "mode": "existing_dependency",
+      "dependency": {
+        "name": "zod",
+        "constraint": "^3.24.3"
+      },
+      "repo": "colinhacks/zod",
+      "sha": "2554b70c3d4a80273381e61d527d820720626440",
+      "license": "MIT"
+    }
+  ]
+}
